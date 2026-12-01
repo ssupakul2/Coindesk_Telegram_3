@@ -60,13 +60,13 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.0713,
+    "high_water_mark": 0.0726,
     "status": "open"
   },
   "BNB": {
     "entry_price": 552.12,
     "entry_time": "2026-11-27T22:29:50.900607+00:00",
-    "sl": 500.384,
+    "sl": 552.12,
     "original_sl": 500.384,
     "tp1": 566.2556464285715,
     "tp2": 580.3912928571428,
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 558.64,
+    "high_water_mark": 563.81,
     "status": "open"
   }
 }
