@@ -15,22 +15,6 @@
     "high_water_mark": 1.731e-05,
     "status": "open"
   },
-  "AVAX": {
-    "entry_price": 6.857,
-    "entry_time": "2026-11-23T19:29:58.696748+00:00",
-    "sl": 6.22915,
-    "original_sl": 6.22915,
-    "tp1": 7.1406382142857145,
-    "tp2": 7.424276428571429,
-    "tier": "mid",
-    "atr_at_entry": 0.15957142857142856,
-    "tp1_hit": false,
-    "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 6.858,
-    "status": "open"
-  },
   "SUI": {
     "entry_price": 0.6701,
     "entry_time": "2026-11-23T22:29:53.139202+00:00",
@@ -47,36 +31,20 @@
     "high_water_mark": 0.689,
     "status": "open"
   },
-  "OP": {
-    "entry_price": 0.0712,
-    "entry_time": "2026-11-27T19:29:53.671927+00:00",
-    "sl": 0.0712,
-    "original_sl": 0.06583499999999999,
-    "tp1": 0.07414235714285715,
-    "tp2": 0.07708471428571428,
+  "TRX": {
+    "entry_price": 0.289,
+    "entry_time": "2026-12-03T07:26:51.789097+00:00",
+    "sl": 0.27454999999999996,
+    "original_sl": 0.27454999999999996,
+    "tp1": 0.29669071428571425,
+    "tp2": 0.3043814285714286,
     "tier": "mid",
-    "atr_at_entry": 0.0019714285714285723,
+    "atr_at_entry": 0.0027714285714285753,
     "tp1_hit": false,
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.0741,
-    "status": "open"
-  },
-  "BNB": {
-    "entry_price": 552.12,
-    "entry_time": "2026-11-27T22:29:50.900607+00:00",
-    "sl": 560.4964285714285,
-    "original_sl": 500.384,
-    "tp1": 566.2556464285715,
-    "tp2": 580.3912928571428,
-    "tier": "mid",
-    "atr_at_entry": 9.149285714285716,
-    "tp1_hit": true,
-    "tp1_5_hit": false,
-    "partial_closed": true,
-    "remaining_size_pct": 0.5,
-    "high_water_mark": 569.66,
+    "high_water_mark": 0.289,
     "status": "open"
   }
 }
