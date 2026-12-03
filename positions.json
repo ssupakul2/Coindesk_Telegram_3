@@ -63,20 +63,20 @@
     "high_water_mark": 1619.73,
     "status": "open"
   },
-  "BNB": {
-    "entry_price": 507.73,
-    "entry_time": "2026-12-03T13:29:54.702868+00:00",
-    "sl": 507.73,
-    "original_sl": 482.3435,
-    "tp1": 532.4265892857144,
-    "tp2": 557.1231785714286,
+  "SOL": {
+    "entry_price": 67.04,
+    "entry_time": "2026-12-03T19:29:51.696340+00:00",
+    "sl": 60.8855,
+    "original_sl": 60.8855,
+    "tp1": 72.17483214285714,
+    "tp2": 77.30966428571428,
     "tier": "mid",
-    "atr_at_entry": 10.903571428571443,
+    "atr_at_entry": 2.2014285714285684,
     "tp1_hit": false,
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 525.83,
+    "high_water_mark": 67.04,
     "status": "open"
   }
 }
