@@ -15,38 +15,6 @@
     "high_water_mark": 0.689,
     "status": "open"
   },
-  "ETH": {
-    "entry_price": 1588.59,
-    "entry_time": "2026-12-04T04:26:51.899231+00:00",
-    "sl": 1525.08525,
-    "original_sl": 1525.08525,
-    "tp1": 1682.284725,
-    "tp2": 1775.9794499999998,
-    "tier": "major",
-    "atr_at_entry": 51.40999999999998,
-    "tp1_hit": false,
-    "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 1588.59,
-    "status": "open"
-  },
-  "XRP": {
-    "entry_price": 0.8214,
-    "entry_time": "2026-12-04T13:29:49.741867+00:00",
-    "sl": 0.78033,
-    "original_sl": 0.78033,
-    "tp1": 0.895626,
-    "tp2": 0.9698519999999999,
-    "tier": "mid",
-    "atr_at_entry": 0.02779999999999999,
-    "tp1_hit": false,
-    "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 0.8214,
-    "status": "open"
-  },
   "OP": {
     "entry_price": 0.0701,
     "entry_time": "2026-12-04T19:29:53.897940+00:00",
@@ -77,6 +45,22 @@
     "partial_closed": false,
     "remaining_size_pct": 1.0,
     "high_water_mark": 5.992,
+    "status": "open"
+  },
+  "BNB": {
+    "entry_price": 471.9,
+    "entry_time": "2026-12-04T22:29:52.267069+00:00",
+    "sl": 448.30499999999995,
+    "original_sl": 448.30499999999995,
+    "tp1": 518.4940446428571,
+    "tp2": 565.0880892857142,
+    "tier": "mid",
+    "atr_at_entry": 17.90357142857142,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 471.9,
     "status": "open"
   }
 }
