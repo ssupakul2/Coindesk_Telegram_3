@@ -60,7 +60,23 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 55.7,
+    "high_water_mark": 57.07,
+    "status": "open"
+  },
+  "FLOKI": {
+    "entry_price": 1.365e-05,
+    "entry_time": "2026-12-05T22:29:49.699951+00:00",
+    "sl": 1.2558e-05,
+    "original_sl": 1.2558e-05,
+    "tp1": 1.6432232142857144e-05,
+    "tp2": 1.9214464285714285e-05,
+    "tier": "small",
+    "atr_at_entry": 8.392857142857143e-07,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 1.365e-05,
     "status": "open"
   }
 }
