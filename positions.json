@@ -12,7 +12,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 44638.73,
+    "high_water_mark": 45089.81,
     "status": "open"
   },
   "ADA": {
@@ -28,7 +28,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.1206,
+    "high_water_mark": 0.123,
     "status": "open"
   },
   "SHIB": {
@@ -44,7 +44,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 2.96e-06,
+    "high_water_mark": 3.01e-06,
     "status": "open"
   }
 }
