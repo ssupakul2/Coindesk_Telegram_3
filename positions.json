@@ -28,7 +28,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.123,
+    "high_water_mark": 0.1242,
     "status": "open"
   },
   "SHIB": {
@@ -44,13 +44,13 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 3.02e-06,
+    "high_water_mark": 3.11e-06,
     "status": "open"
   },
   "SOL": {
     "entry_price": 54.47,
     "entry_time": "2026-12-05T13:29:54.956010+00:00",
-    "sl": 50.839285714285715,
+    "sl": 54.47,
     "original_sl": 50.839285714285715,
     "tp1": 64.35461964285714,
     "tp2": 74.23923928571428,
@@ -60,7 +60,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 59.11,
+    "high_water_mark": 60.03,
     "status": "open"
   },
   "FLOKI": {
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 1.391e-05,
+    "high_water_mark": 1.422e-05,
     "status": "open"
   }
 }
