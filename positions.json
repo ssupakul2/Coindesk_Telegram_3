@@ -12,7 +12,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 45089.81,
+    "high_water_mark": 46603.6,
     "status": "open"
   },
   "ADA": {
@@ -28,7 +28,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.1242,
+    "high_water_mark": 0.1269,
     "status": "open"
   },
   "SHIB": {
@@ -44,7 +44,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 3.11e-06,
+    "high_water_mark": 3.21e-06,
     "status": "open"
   },
   "SOL": {
@@ -60,7 +60,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 60.03,
+    "high_water_mark": 61.05,
     "status": "open"
   },
   "FLOKI": {
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 1.422e-05,
+    "high_water_mark": 1.466e-05,
     "status": "open"
   }
 }
