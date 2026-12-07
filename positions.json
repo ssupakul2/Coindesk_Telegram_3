@@ -2,7 +2,7 @@
   "BTC": {
     "entry_price": 44229.64,
     "entry_time": "2026-12-05T01:26:54.552921+00:00",
-    "sl": 41300.00428571428,
+    "sl": 44229.64,
     "original_sl": 41300.00428571428,
     "tp1": 50484.93685,
     "tp2": 57105.38896428572,
@@ -12,7 +12,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 47337.99,
+    "high_water_mark": 48127.91,
     "status": "open"
   },
   "ADA": {
@@ -28,7 +28,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.1303,
+    "high_water_mark": 0.1304,
     "status": "open"
   },
   "SHIB": {
@@ -44,7 +44,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 3.26e-06,
+    "high_water_mark": 3.3e-06,
     "status": "open"
   },
   "SOL": {
@@ -66,7 +66,7 @@
   "FLOKI": {
     "entry_price": 1.365e-05,
     "entry_time": "2026-12-05T22:29:49.699951+00:00",
-    "sl": 1.2558e-05,
+    "sl": 1.365e-05,
     "original_sl": 1.2558e-05,
     "tp1": 1.6432232142857144e-05,
     "tp2": 1.9214464285714285e-05,
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 1.503e-05,
+    "high_water_mark": 1.509e-05,
     "status": "open"
   }
 }
