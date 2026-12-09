@@ -2,17 +2,17 @@
   "BTC": {
     "entry_price": 44229.64,
     "entry_time": "2026-12-05T01:26:54.552921+00:00",
-    "sl": 44229.64,
+    "sl": 49563.74357142857,
     "original_sl": 41300.00428571428,
     "tp1": 50484.93685,
     "tp2": 57105.38896428572,
     "tier": "major",
     "atr_at_entry": 2929.6357142857146,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 49686.67,
+    "partial_closed": true,
+    "remaining_size_pct": 0.5,
+    "high_water_mark": 50781.45,
     "status": "open"
   },
   "ADA": {
@@ -44,7 +44,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 3.36e-06,
+    "high_water_mark": 3.39e-06,
     "status": "open"
   },
   "SOL": {
