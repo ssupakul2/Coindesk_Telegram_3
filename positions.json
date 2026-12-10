@@ -1,20 +1,4 @@
 {
-  "BTC": {
-    "entry_price": 44229.64,
-    "entry_time": "2026-12-05T01:26:54.552921+00:00",
-    "sl": 49563.74357142857,
-    "original_sl": 41300.00428571428,
-    "tp1": 50484.93685,
-    "tp2": 57105.38896428572,
-    "tier": "major",
-    "atr_at_entry": 2929.6357142857146,
-    "tp1_hit": true,
-    "tp1_5_hit": false,
-    "partial_closed": true,
-    "remaining_size_pct": 0.5,
-    "high_water_mark": 50781.45,
-    "status": "open"
-  },
   "ADA": {
     "entry_price": 0.1173,
     "entry_time": "2026-12-05T01:26:54.684233+00:00",
@@ -77,6 +61,22 @@
     "partial_closed": false,
     "remaining_size_pct": 1.0,
     "high_water_mark": 1.509e-05,
+    "status": "open"
+  },
+  "BNB": {
+    "entry_price": 451.03,
+    "entry_time": "2026-12-10T04:26:48.427291+00:00",
+    "sl": 415.4825,
+    "original_sl": 415.4825,
+    "tp1": 472.1139571428571,
+    "tp2": 493.19791428571426,
+    "tier": "mid",
+    "atr_at_entry": 9.898571428571428,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 451.03,
     "status": "open"
   }
 }
