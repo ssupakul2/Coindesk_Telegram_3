@@ -47,22 +47,6 @@
     "high_water_mark": 62.72,
     "status": "open"
   },
-  "FLOKI": {
-    "entry_price": 1.365e-05,
-    "entry_time": "2026-12-05T22:29:49.699951+00:00",
-    "sl": 1.365e-05,
-    "original_sl": 1.2558e-05,
-    "tp1": 1.6432232142857144e-05,
-    "tp2": 1.9214464285714285e-05,
-    "tier": "small",
-    "atr_at_entry": 8.392857142857143e-07,
-    "tp1_hit": false,
-    "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 1.509e-05,
-    "status": "open"
-  },
   "BNB": {
     "entry_price": 451.03,
     "entry_time": "2026-12-10T04:26:48.427291+00:00",
@@ -77,6 +61,22 @@
     "partial_closed": false,
     "remaining_size_pct": 1.0,
     "high_water_mark": 456.01,
+    "status": "open"
+  },
+  "NEAR": {
+    "entry_price": 2.254,
+    "entry_time": "2026-12-15T01:26:49.627016+00:00",
+    "sl": 2.1412999999999998,
+    "original_sl": 2.1412999999999998,
+    "tp1": 2.367532857142857,
+    "tp2": 2.481065714285714,
+    "tier": "mid",
+    "atr_at_entry": 0.06414285714285708,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 2.254,
     "status": "open"
   }
 }
