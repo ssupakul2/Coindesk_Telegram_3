@@ -62,21 +62,5 @@
     "remaining_size_pct": 1.0,
     "high_water_mark": 456.01,
     "status": "open"
-  },
-  "NEAR": {
-    "entry_price": 2.254,
-    "entry_time": "2026-12-15T01:26:49.627016+00:00",
-    "sl": 2.254,
-    "original_sl": 2.1412999999999998,
-    "tp1": 2.367532857142857,
-    "tp2": 2.481065714285714,
-    "tier": "mid",
-    "atr_at_entry": 0.06414285714285708,
-    "tp1_hit": true,
-    "tp1_5_hit": false,
-    "partial_closed": true,
-    "remaining_size_pct": 0.5,
-    "high_water_mark": 2.369,
-    "status": "open"
   }
 }
