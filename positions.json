@@ -46,5 +46,37 @@
     "remaining_size_pct": 1.0,
     "high_water_mark": 456.01,
     "status": "open"
+  },
+  "BTC": {
+    "entry_price": 43599.02,
+    "entry_time": "2026-12-16T19:29:55.978281+00:00",
+    "sl": 42328.41785714286,
+    "original_sl": 42328.41785714286,
+    "tp1": 45695.513535714286,
+    "tp2": 47792.00707142857,
+    "tier": "major",
+    "atr_at_entry": 1270.6021428571428,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 43599.02,
+    "status": "open"
+  },
+  "ETH": {
+    "entry_price": 1345.48,
+    "entry_time": "2026-12-16T19:29:56.012307+00:00",
+    "sl": 1276.96725,
+    "original_sl": 1276.96725,
+    "tp1": 1411.0730446428572,
+    "tp2": 1476.6660892857142,
+    "tier": "major",
+    "atr_at_entry": 40.67785714285713,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 1345.48,
+    "status": "open"
   }
 }
