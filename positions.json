@@ -60,7 +60,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 45064.89,
+    "high_water_mark": 45284.88,
     "status": "open"
   },
   "ETH": {
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 1397.9,
+    "high_water_mark": 1409.17,
     "status": "open"
   }
 }
