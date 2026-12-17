@@ -66,17 +66,17 @@
   "ETH": {
     "entry_price": 1345.48,
     "entry_time": "2026-12-16T19:29:56.012307+00:00",
-    "sl": 1345.48,
+    "sl": 1376.9907142857144,
     "original_sl": 1276.96725,
     "tp1": 1411.0730446428572,
     "tp2": 1476.6660892857142,
     "tier": "major",
     "atr_at_entry": 40.67785714285713,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 1409.17,
+    "partial_closed": true,
+    "remaining_size_pct": 0.5,
+    "high_water_mark": 1413.17,
     "status": "open"
   }
 }
