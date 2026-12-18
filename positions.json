@@ -60,13 +60,13 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 1491.84,
+    "high_water_mark": 1498.54,
     "status": "open"
   },
   "BTC": {
     "entry_price": 44749.5,
     "entry_time": "2026-12-18T04:26:54.134673+00:00",
-    "sl": 41600.003249999994,
+    "sl": 44749.5,
     "original_sl": 41600.003249999994,
     "tp1": 46171.473808928575,
     "tp2": 47593.44761785714,
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 45416.79,
+    "high_water_mark": 45748.96,
     "status": "open"
   }
 }
