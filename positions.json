@@ -60,7 +60,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 1498.54,
+    "high_water_mark": 1516.12,
     "status": "open"
   },
   "BTC": {
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 45748.96,
+    "high_water_mark": 45754.26,
     "status": "open"
   }
 }
