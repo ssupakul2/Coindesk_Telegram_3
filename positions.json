@@ -12,7 +12,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.1346,
+    "high_water_mark": 0.1351,
     "status": "open"
   },
   "SHIB": {
@@ -60,13 +60,13 @@
     "tp1_5_hit": false,
     "partial_closed": true,
     "remaining_size_pct": 0.5,
-    "high_water_mark": 1556.94,
+    "high_water_mark": 1565.73,
     "status": "open"
   },
   "BTC": {
     "entry_price": 44749.5,
     "entry_time": "2026-12-18T04:26:54.134673+00:00",
-    "sl": 45910.212857142855,
+    "sl": 46052.76142857143,
     "original_sl": 41600.003249999994,
     "tp1": 46171.473808928575,
     "tp2": 47593.44761785714,
@@ -76,7 +76,7 @@
     "tp1_5_hit": true,
     "partial_closed": true,
     "remaining_size_pct": 0.25,
-    "high_water_mark": 46958.74,
+    "high_water_mark": 47114.93,
     "status": "open"
   }
 }
