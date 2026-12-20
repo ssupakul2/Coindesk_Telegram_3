@@ -63,20 +63,20 @@
     "high_water_mark": 1571.64,
     "status": "open"
   },
-  "BTC": {
-    "entry_price": 44749.5,
-    "entry_time": "2026-12-18T04:26:54.134673+00:00",
-    "sl": 46480.48357142857,
-    "original_sl": 41600.003249999994,
-    "tp1": 46171.473808928575,
-    "tp2": 47593.44761785714,
-    "tier": "major",
-    "atr_at_entry": 1095.9335714285714,
-    "tp1_hit": true,
-    "tp1_5_hit": true,
-    "partial_closed": true,
-    "remaining_size_pct": 0.25,
-    "high_water_mark": 47313.97,
+  "FLOKI": {
+    "entry_price": 1.576e-05,
+    "entry_time": "2026-12-20T22:29:53.387009+00:00",
+    "sl": 1.3432000000000001e-05,
+    "original_sl": 1.3432000000000001e-05,
+    "tp1": 1.6874955357142857e-05,
+    "tp2": 1.7989910714285716e-05,
+    "tier": "small",
+    "atr_at_entry": 3.9642857142857137e-07,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 1.576e-05,
     "status": "open"
   }
 }
