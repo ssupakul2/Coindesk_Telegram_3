@@ -47,22 +47,6 @@
     "high_water_mark": 456.3,
     "status": "open"
   },
-  "ETH": {
-    "entry_price": 1488.89,
-    "entry_time": "2026-12-17T19:29:59.660770+00:00",
-    "sl": 1536.855,
-    "original_sl": 1276.96725,
-    "tp1": 1553.0411589285716,
-    "tp2": 1617.1923178571428,
-    "tier": "major",
-    "atr_at_entry": 40.53785714285714,
-    "tp1_hit": true,
-    "tp1_5_hit": false,
-    "partial_closed": true,
-    "remaining_size_pct": 0.5,
-    "high_water_mark": 1571.64,
-    "status": "open"
-  },
   "FLOKI": {
     "entry_price": 1.576e-05,
     "entry_time": "2026-12-20T22:29:53.387009+00:00",
@@ -77,6 +61,22 @@
     "partial_closed": false,
     "remaining_size_pct": 1.0,
     "high_water_mark": 1.576e-05,
+    "status": "open"
+  },
+  "OP": {
+    "entry_price": 0.0599,
+    "entry_time": "2026-12-21T01:26:53.281570+00:00",
+    "sl": 0.056715,
+    "original_sl": 0.056715,
+    "tp1": 0.06231682142857143,
+    "tp2": 0.06473364285714286,
+    "tier": "mid",
+    "atr_at_entry": 0.0014714285714285714,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 0.0599,
     "status": "open"
   }
 }
