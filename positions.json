@@ -60,7 +60,23 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 458.3,
+    "high_water_mark": 458.8,
+    "status": "open"
+  },
+  "OP": {
+    "entry_price": 0.0596,
+    "entry_time": "2026-12-28T19:29:59.500898+00:00",
+    "sl": 0.05529,
+    "original_sl": 0.05529,
+    "tp1": 0.061540624999999995,
+    "tp2": 0.06348124999999999,
+    "tier": "mid",
+    "atr_at_entry": 0.0011499999999999987,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 0.0596,
     "status": "open"
   }
 }
