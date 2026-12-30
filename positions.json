@@ -50,7 +50,7 @@
   "OP": {
     "entry_price": 0.0607,
     "entry_time": "2026-12-29T19:30:07.271242+00:00",
-    "sl": 0.05529,
+    "sl": 0.0607,
     "original_sl": 0.05529,
     "tp1": 0.06342796428571429,
     "tp2": 0.06615592857142857,
@@ -60,7 +60,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.0616,
+    "high_water_mark": 0.0629,
     "status": "open"
   },
   "DOGE": {
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.04655,
+    "high_water_mark": 0.04672,
     "status": "open"
   }
 }
