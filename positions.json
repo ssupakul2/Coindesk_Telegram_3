@@ -47,26 +47,10 @@
     "high_water_mark": 1.602e-05,
     "status": "open"
   },
-  "OP": {
-    "entry_price": 0.0607,
-    "entry_time": "2026-12-29T19:30:07.271242+00:00",
-    "sl": 0.06399285714285714,
-    "original_sl": 0.05529,
-    "tp1": 0.06342796428571429,
-    "tp2": 0.06615592857142857,
-    "tier": "mid",
-    "atr_at_entry": 0.0014785714285714287,
-    "tp1_hit": true,
-    "tp1_5_hit": true,
-    "partial_closed": true,
-    "remaining_size_pct": 0.25,
-    "high_water_mark": 0.0659,
-    "status": "open"
-  },
   "DOGE": {
     "entry_price": 0.04645,
     "entry_time": "2026-12-29T22:29:09.055546+00:00",
-    "sl": 0.0406916,
+    "sl": 0.04645,
     "original_sl": 0.0406916,
     "tp1": 0.04822885,
     "tp2": 0.050007699999999995,
@@ -76,7 +60,23 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 0.04681,
+    "high_water_mark": 0.04822,
+    "status": "open"
+  },
+  "OP": {
+    "entry_price": 0.0677,
+    "entry_time": "2026-12-31T01:27:04.455031+00:00",
+    "sl": 0.059565,
+    "original_sl": 0.059565,
+    "tp1": 0.07232144642857143,
+    "tp2": 0.07694289285714286,
+    "tier": "mid",
+    "atr_at_entry": 0.002007142857142859,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 0.0677,
     "status": "open"
   }
 }
