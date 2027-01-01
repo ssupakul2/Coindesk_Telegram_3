@@ -66,7 +66,7 @@
   "SOL": {
     "entry_price": 59.37,
     "entry_time": "2026-12-31T19:29:50.740972+00:00",
-    "sl": 55.546499999999995,
+    "sl": 59.37,
     "original_sl": 55.546499999999995,
     "tp1": 61.69146428571428,
     "tp2": 64.01292857142857,
@@ -76,7 +76,7 @@
     "tp1_5_hit": false,
     "partial_closed": false,
     "remaining_size_pct": 1.0,
-    "high_water_mark": 60.39,
+    "high_water_mark": 60.68,
     "status": "open"
   }
 }
