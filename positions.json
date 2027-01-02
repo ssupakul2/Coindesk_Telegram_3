@@ -31,22 +31,6 @@
     "high_water_mark": 1.602e-05,
     "status": "open"
   },
-  "OP": {
-    "entry_price": 0.0677,
-    "entry_time": "2026-12-31T01:27:04.455031+00:00",
-    "sl": 0.059565,
-    "original_sl": 0.059565,
-    "tp1": 0.07232144642857143,
-    "tp2": 0.07694289285714286,
-    "tier": "mid",
-    "atr_at_entry": 0.002007142857142859,
-    "tp1_hit": false,
-    "tp1_5_hit": false,
-    "partial_closed": false,
-    "remaining_size_pct": 1.0,
-    "high_water_mark": 0.0677,
-    "status": "open"
-  },
   "BTC": {
     "entry_price": 49250.01,
     "entry_time": "2026-12-31T19:29:50.676979+00:00",
@@ -77,6 +61,22 @@
     "partial_closed": false,
     "remaining_size_pct": 1.0,
     "high_water_mark": 0.7235,
+    "status": "open"
+  },
+  "TRX": {
+    "entry_price": 0.2834,
+    "entry_time": "2027-01-02T07:26:47.681614+00:00",
+    "sl": 0.268375,
+    "original_sl": 0.268375,
+    "tp1": 0.2872828571428571,
+    "tp2": 0.2911657142857143,
+    "tier": "mid",
+    "atr_at_entry": 0.0017142857142857198,
+    "tp1_hit": false,
+    "tp1_5_hit": false,
+    "partial_closed": false,
+    "remaining_size_pct": 1.0,
+    "high_water_mark": 0.2834,
     "status": "open"
   }
 }
